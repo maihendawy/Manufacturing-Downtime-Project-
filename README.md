@@ -198,7 +198,7 @@ These are proposed review priorities based on recorded events. Actual improvemen
 | Project report | [Manufacturing_Downtime_Report.pdf](Manufacturing_Downtime_Report.pdf) |
 | Presentation | [presentation.pptx](presentation.pptx) |
 | Power BI project entry file | [Final project.pbip](Final%20project.pbip) |
-| Project Material Files — Google Drive |  |
+| Project Material Files — Google Drive |  | (https://drive.google.com/drive/folders/1MW3UJUj8yptcHjY4-K7_v5wA6_p4ReBl?usp=sharing) |
 
 The Power BI entry file requires its matching Report and SemanticModel folders to open the complete project.
 
